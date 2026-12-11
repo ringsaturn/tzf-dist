@@ -46,14 +46,15 @@ env:
   #                        simplifier: v0.0.2026-f has 63 regions in lite.tzb
   #                        and 49 in full.tzb that no polygon covers, this
   #                        build has none; borders that three or more rings
-  #                        follow are simplified and stored once)
+  #                        follow are simplified and stored once), then v2.3.1
   #
   # 2026-10-11, pinned to tzf v2.1.3 (contains 2a8b432, the shared-border
   #             transition fix, and requires tzf-dist v0.0.2026-e).
   # 2026-12-11, pinned to tzf 82c3b2c (main after v2.3.0), the first pin that
-  #             has cmd/checkcoverage. Moves to the tzf tag that requires
-  #             tzf-dist v0.0.2026-f-fix1 once that tag exists.
-  TZF_REF: "82c3b2c1328d2061bd8de23a3d8431bf82a57083"
+  #             has cmd/checkcoverage, for the v0.0.2026-f-fix1 build; then to
+  #             tzf v2.3.1 (82c3b2c plus the go.mod change that requires
+  #             tzf-dist v0.0.2026-f-fix1, same pipeline).
+  TZF_REF: "v2.3.1"
 
 defaults:
   run:
