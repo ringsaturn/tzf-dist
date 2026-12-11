@@ -45,6 +45,13 @@ SECTIONS = [
             ("tzb2tzm", "/tmp/stats-tzm.txt"),
         ],
     ),
+    (
+        "## Coverage (regions no polygon covers, regions several cover)",
+        [
+            ("checkcoverage lite.tzb", "/tmp/stats-coverage-lite.txt"),
+            ("checkcoverage full.tzb", "/tmp/stats-coverage-full.txt"),
+        ],
+    ),
 ]
 
 
